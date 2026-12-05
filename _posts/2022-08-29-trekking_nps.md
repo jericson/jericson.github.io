@@ -3,7 +3,7 @@ layout: post
 title: "Trekking the National Parks: Second Edition"
 subtitle: Ticket to Travel
 comments: yes
-tags: game review
+tags: game review ⭐⭐⭐
 ---
 
 Inside the front cover of the Trekking the National Parks' box is the
@@ -62,7 +62,7 @@ number printed on the card, but you can play more than one card to
 travel further. (And the Grand Canyon bonus gives +1 to anyone who has
 claimed it.) While players may not pass through other players' pawns,
 it's hard to block someone because there are always at least two ways
-to get where you want to go. 
+to get where you want to go.
 
 The rules say that if you end movement on another player's space, that
 sends them back to the starting space. We haven't played that way. Not
@@ -97,14 +97,14 @@ picture and a few sentences about the park. Then a new park comes out
 for everyone to find on the map. It's a natural way to learn a bit
 more about the National Park system but not so as to make it feel like
 _an educational game_. "When can we go to Carlsbad Caverns?" is a
-direct quote from our most recent game. 
+direct quote from our most recent game.
 
 I'm not going to say that Trekking the National Parks makes Ticket to
 Ride irrelevant or whatever. It's not necessarily a game that holds up
 to hundreds of plays. Fundamentally the interaction between players
 isn't competitive enough and the puzzle of getting points isn't
 engaging enough. And yet, Trekking does an excellent job of evoking
-the wonder of travel. 
+the wonder of travel.
 
 <!--  LocalWords:  incentivize incentivizes
  -->

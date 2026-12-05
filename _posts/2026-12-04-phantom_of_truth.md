@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'A Phantom of Truth'
-tags: game review
+tags: game review ⭐
 comments: yes
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Terraforming Mars: Ares Expedition"
 subtitle: A game about applied research
-tags: game review
+tags: game review ⭐⭐⭐⭐⭐
 comments: yes
 ---
 
@@ -66,7 +66,7 @@ comes from discovering winning strategies. For instance, you might:
    own moons on the surface of the planet.
 3. Use a special ability (from the Helion corporation or the Power
    Infrastructure project) to convert heat into money.
-   
+
 In fact, you might use all three of these strategies in concert since
 most of the events in the deck are space projects and cost quite a
 bit. When playing solitaire, it's necessary to have a plan to increase
@@ -185,10 +185,10 @@ See also the discussion of this review on
     two to oxygen or heat between each reset of the dummy deck. I play
     with no bonus (expert mode) and I don't mind losing a lot more
     times than winning.
-    
+
 [^3]: Technically "Mega Credits", but I like to think it stands for
     either Martian Cash or Mars Coin.
-    
+
 [^4]: Steel reduces the cost of cards with the building tag and
     titanium reduces the cost of card tagged with the space symbol.
 

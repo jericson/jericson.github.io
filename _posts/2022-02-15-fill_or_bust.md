@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'Fill or Bust: Best version of the 6-dice push-your-luck game'
-tags: game review
+tags: game review ⭐⭐
 comments: true
 ---
 
@@ -28,4 +28,3 @@ At its best, Fill or Bust creates stories out of the random roll of the dice. So
 Now Fill or Bust is not without flaws. The Bonus cards are not enough to entice people to risk banked points when there's only one or two dice left. Vengeance cards make the game drag on. Double Trouble is almost always a lot of rolling to end up with nothing. There are probably too many No Dice cards in the mix. Most of the card types take all the push-your-luck decisions away from players. While there is no hard limit to the number of players, the time between turns gets longer and longer with more players. Playing to the 10k target often takes longer than people are interested in playing.
 
 And yet, Fill or Bust remains a family favorite because it's a lightweight, easy-going and accessible way to spend time with each other.
-

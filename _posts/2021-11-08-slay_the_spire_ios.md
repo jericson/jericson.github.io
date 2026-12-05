@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Slay the Spire: Difficult to play this excellent game on the iPhone"
-tags: review game
+tags: review game ⭐⭐⭐⭐
 comments: yes
 date: 2021-03-04
 ---
@@ -63,19 +63,19 @@ Writing now in November of 2021 I have a few emendations:
 1. There was an update after a year of no visible progress. It allows
    me to listen to audio books and podcasts, so that's a step in the
    right direction.
-   
+
 2. I recently learned that it's possible to [turn on an option to zoom
    in on the
    iPhone](https://support.apple.com/guide/iphone/zoom-iph3e2e367e/ios). It's
    intended as an accessibility option and I suppose that's how I'm
    using it. Not so much that my eyesight is hampered, but some ports
    to iOS are. Sadly it merely makes the game playable, not enjoyable.
-   
+
 3. I also learned I could AirPlay my screen to the TV. Then I
    remembered I have the Steam version of the game on my laptop, so
    what's the point? (Well, there are a few games I have on iOS, but
    not Steam, so I do use that trick occasionally. Still irritating.)
-   
+
 4. The Star Realms app works so much better. It makes any card nearly
    as tall as the screen (held in landscape) when you tap and hold. I
    should review that game. (But don't bother posting it to the app

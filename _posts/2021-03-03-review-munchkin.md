@@ -2,7 +2,7 @@
 layout: post
 title: 'Munchkin'
 subtitle: 'Optimized for very specific people'
-tags: game review
+tags: game review ⭐
 ---
 
 [Originally published on Board Game

@@ -2,7 +2,7 @@
 layout: post
 title: 'Catan: Junior'
 subtitle: 'Simple but not immature'
-tags: game review
+tags: game review ⭐⭐⭐
 ---
 
 [Originally published on Board Game
@@ -17,7 +17,7 @@ Only one die is used which means each number has equal odds of being rolled. It'
 
 The range of options of what you can do with those resources is similarly reduced. There are no city upgrades and buying cards won't give you secret victory points. Instead the goal is to build seven settlements and you get to place one settlement if you have bought the most development cards. So no longest road or biggest army bonus. Instead of requiring two road segments between settlements, only one is needed.
 
-I should point out that the theme of Catan: Junior has been shifted from settlers to pirates. So the settlements are called pirate lairs, the connections between lairs are pirate ships and the robber who moves when someone rolls a six is the Ghost Captain. Development cards are named after the parrot mascot Coco. It's a more coherent and compelling theme than the original. 
+I should point out that the theme of Catan: Junior has been shifted from settlers to pirates. So the settlements are called pirate lairs, the connections between lairs are pirate ships and the robber who moves when someone rolls a six is the Ghost Captain. Development cards are named after the parrot mascot Coco. It's a more coherent and compelling theme than the original.
 
 One risk of simplifying games for children is they become mere activities. Game likes <a  href="https://boardgamegeek.com/boardgame/5048/candy-land"   >Candy Land</a> or <a  href="https://boardgamegeek.com/boardgame/5432/chutes-and-ladders"   >Chutes and Ladders</a> are races to the finish based entirely on chance. Catan: Junior isn't that. Players must plan their trades and decide what they will purchase each turn. When they move the Ghost Captain, they chose which resources they want and which island to make fallow. These decisions tilt the game's luck.
 

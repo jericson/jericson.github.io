@@ -2,7 +2,7 @@
 layout: post
 title:  Tablut
 subtitle: More like Viking Go than Viking Chess
-tags: game review
+tags: game review ⭐⭐⭐
 comments: yes
 ---
 

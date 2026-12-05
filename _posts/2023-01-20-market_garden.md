@@ -2,7 +2,7 @@
 layout: post
 title:  "Battle Card: Market Garden"
 subtitle: A beautifully simple model of a SNAFU
-tags: game review
+tags: game review ⭐⭐⭐⭐
 comments: true
 ---
 
@@ -41,13 +41,13 @@ The rules consume half a sheet of paper and the map takes the other
 half. (This is a free print-and-play game.) It really takes 5 minutes
 or so to complete and can be won with as few as 12 die rolls. After
 the first game or two, you won't even need to reference the rules
-other than the CRT. 
+other than the CRT.
 
 I regret to inform you, however, that Battle Card: Market Garden isn't
 much of a game. There are plenty of decisions, but almost all of them
 are forced. While it's certainly possible to play poorly, the
 difference between winning and losing comes down to luck more than
-anything else. 
+anything else.
 
 Historical war games frequently exhibit a tension between accurately
 modeling their subject and providing a balanced competition. Usually
@@ -69,7 +69,7 @@ The only decisions remaining are:
 
 1. Attack or defend with each airborne unit and
 2. Whether to advance an airborne unit or 30 Corps.
-   
+
 Those decisions are further restricted by the mission goals. The
 101<sup>st</sup> Airborne _must attack_ on day 1 so that 30 Corps can
 advance into Eindhoven. 1<sup>st</sup> Airborne _should attack_ in
@@ -124,7 +124,7 @@ grids](https://earthscience.stackexchange.com/questions/19/how-do-weather-models
 battles swing on details that can't be anticipated: boats that arrive
 too late for a planned river crossing or radios that don't work
 because of sunspots. Modeling that sort of event creates false
-precision. 
+precision.
 
 Better to build a simple model that's broadly correct and can be run
 many times. Battle Card: Market Garden is just that sort of model and

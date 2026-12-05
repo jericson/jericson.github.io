@@ -2,7 +2,7 @@
 layout: post
 title:  Lost Cities
 subtitle: The espresso of card games
-tags: review game
+tags: review game ⭐⭐⭐⭐⭐
 comments: yes
 image: /images/lost_cities.jpg
 ---
@@ -26,7 +26,7 @@ I'd describe the game in abstract terms:
 > increase the cost of the column, so starting with 3 coins means that
 > column costs 80 before the first number is played. Each number,
 > however, is also multiplied when scored.
-> 
+>
 > Instead of playing a card, you may discard a card into one of the 5
 > shared discard piles (one per suit). After you play or discard, you
 > must draw the top card from either a discard pile or the deck. As
@@ -192,7 +192,7 @@ I would now like to address valid and invalid criticisms of Lost Cities:
   whatever you have planned to do next. Same with Lost Cities. Enjoy
   the experience and put off the calculations until the later. (Or
   learn to do the math in your head to gain an advantage!)
-  
+
 Lost Cities is the sort of game that manages to offer interesting
 decisions while also being comfortably familiar. It comes quite close
 to being a perfect experience for two players with the single (and

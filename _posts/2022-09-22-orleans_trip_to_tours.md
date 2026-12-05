@@ -2,7 +2,7 @@
 layout: post
 title: 'Orléans: The Trip To Tours'
 subtitle:  The Touring Merchant problem
-tags: game review
+tags: game review ⭐⭐⭐
 comments: yes
 ---
 

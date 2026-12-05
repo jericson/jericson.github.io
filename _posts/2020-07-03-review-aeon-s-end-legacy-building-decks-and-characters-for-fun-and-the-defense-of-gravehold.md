@@ -2,7 +2,7 @@
 layout: post
 title:  'Aeon''s End: Legacy'
 subtitle: 'Building decks and characters for fun and the defense of Gravehold'
-tags: game review tabletop
+tags: game review tabletop ⭐⭐⭐
 ---
 
 The Legacy version of Aeon's End is a pretty good introduction to the
@@ -83,6 +83,7 @@ minions. From a role-playing perspective, you want to defeat the
 fiend. But from a game-play perspective, you might as well let
 Gravehold or your party expire. Maybe it would have helped if there
 were some reward for going for a win?</details>
+
 
 The mages we built are fun to play! I don't know if it's a tribute to
 the game's design or our good choices, but just about every battle

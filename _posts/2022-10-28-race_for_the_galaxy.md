@@ -2,7 +2,7 @@
 layout: post
 title: "Race for the Galaxy"
 subtitle: The faults in its stars
-tags: game review
+tags: game review ⭐⭐⭐
 comments: yes
 ---
 
@@ -84,7 +84,7 @@ On the whole, Race for the Galaxy's cards feel thematic. "Space
 Marines" boost your military by +2 and the "Alien Rosetta Stone World"
 makes it easier to settle alien planets. Exploring turns up possible
 worlds to settle and developments to invest in. Producing and
-consuming goods requires planning ahead. 
+consuming goods requires planning ahead.
 
 It's handy that most of the game can be played simultaneously. Of
 course, that means there's very little player interaction after the
@@ -119,8 +119,8 @@ welcome. What's odd is that there are separate cards for each
 option. Ares Expedition has two possible bonuses for Construction and
 just lists them both on the same card:
 
-> Draw a card  
-> OR  
+> Draw a card
+> OR
 > Play and additional blue or red card this phase
 
 I suspect the reason Race has separate cards has something to do with

@@ -2,7 +2,7 @@
 layout: post
 title: 'Baseball Highlights 2045: 7-Card Promo Pack'
 subtitle: Mixed bag
-tags: game review
+tags: game review ⭐⭐⭐
 comments: true
 ---
 
@@ -50,7 +50,7 @@ history](https://www.baseball-almanac.com/box-scores/boxscore.php?boxid=19650822
 said, his legacy seems to be that of a supremely excellent natural
 talent.
 
-## Wiffle's Revenge and foil Wiffle's Revenge 
+## Wiffle's Revenge and foil Wiffle's Revenge
 
 ![Wiffle, Wiffle's Revenge and foil Wiffle's Revenge](/images/bh_wiffle.jpg)
 
@@ -79,7 +79,7 @@ Wiffle Bot is something of a mascot for Baseball Highlights: 2025:
 
 It's just about a perfect summation of the aesthetic of the game. The
 weather vane sells the idea that these are steam-era machines cobbled
-together to perform a specific (and somewhat bizarre) purpose. 
+together to perform a specific (and somewhat bizarre) purpose.
 
 ## Kris Correa and foil Kris Correa
 
@@ -167,7 +167,7 @@ on a trip.
 
 If you are a bigger fan of foil cards or Wiffle Bot, I could see this
 being a home run. For me, it's a soft hit that drops in front of an
-outfielder. 
+outfielder.
 
 ---
 
