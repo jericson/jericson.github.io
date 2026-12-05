@@ -11,7 +11,7 @@ permalink: /reviews/
 <div class="home">
 
   <ul class="post-list">
-    
+
     {% for post in site.posts %}
     {% if post.tags contains 'review' %}
       <li>
@@ -19,8 +19,13 @@ permalink: /reviews/
 
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
-            {% include subtitle.html post=post %}
-          </a>
+            {%- include subtitle.html post=post -%}
+          {%- assign ratings = "⭐,⭐⭐" |  split: "," -%}
+          {%- for stars in ratings %}
+            {%- if post.tags contains stars %}
+              ({{ stars }})
+            {%- endif -%}
+          {%- endfor -%}
         </h2>
       </li>
     {% endif %}
@@ -30,4 +35,3 @@ permalink: /reviews/
   <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
 
 </div>
-
