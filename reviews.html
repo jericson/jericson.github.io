@@ -20,7 +20,7 @@ permalink: /reviews/
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
             {%- include subtitle.html post=post -%}
-          {%- assign ratings = "⭐,⭐⭐" |  split: "," -%}
+          {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
           {%- for stars in ratings %}
             {%- if post.tags contains stars %}
               ({{ stars }})
