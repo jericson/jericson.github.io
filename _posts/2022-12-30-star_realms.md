@@ -2,7 +2,7 @@
 layout: post
 title:  Star Realms
 subtitle: Luck is the residue of its design
-tags: game review
+tags: game review ⭐⭐⭐⭐⭐
 comments: true
 ---
 
@@ -152,13 +152,13 @@ masterwork of the genre.
 
 [^1]: This is only considering the orginal Core Set. There are many
     expansions that can add many more cards to the game, if you want.
-    
+
 [^2]: Or three if you are the first player. This is intended to
     mitigate the first player advantage.
-    
+
 [^3]: Given the theme of running a star realm, hit points are called
     Authority in the game.
-    
+
 [^4]: Not counting the Explorers, which are the fallback in case the
     trade row is too pricy or you don't want to risk revealing a card
     your oppenent would want. It's also not counting expansions which

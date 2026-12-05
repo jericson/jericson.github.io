@@ -2,7 +2,7 @@
 layout: post
 title: 'Chess'
 subtitle: 'How to enjoy chess again'
-tags: game review
+tags: game review ⭐⭐⭐
 ---
 
 [Originally published on Board Game
@@ -21,12 +21,12 @@ Generally modern game design strives to protect less experienced players from di
 
 So the obvious way to enjoy chess is to find someone who is your equal. In a way, this is the golden age of amateur chess. There are several chess servers to connect to strangers around the world with comparable rankings. No need to register for tournaments or join a chess club.  The Elo system long used by chess to rate players means you'll quickly be matched with competition at your level. There are even computer chess "players" who don't just play expertly, they play like real players, mistakes and all.
 
-But what if you want to play in person with people you know? There are various handicap rules such as starting without one or both rooks. (Be sure to advance the pawn the rook would have defended so that you don't start with a hanging pawn!) Setting a timer for the better player can help too. But these are blunt instruments. What if the handicap isn't enough? 
+But what if you want to play in person with people you know? There are various handicap rules such as starting without one or both rooks. (Be sure to advance the pawn the rook would have defended so that you don't start with a hanging pawn!) Setting a timer for the better player can help too. But these are blunt instruments. What if the handicap isn't enough?
 
 One solution is to move to the genre of chess puzzles. Again the depth of chess research helps because there are endless puzzles to try out out. (The books I recommended above include hundreds.) For new players (and especially children) this is a good way to practice without feeling discouraged. The more advanced player can set up the position that should lose and see if the other player can find the solution. Then play out the game from there or work together to solve the problem.
 
 You might object that this isn't playing chess so much as teaching it. And you would be right. I could argue that the core of chess is the midgame maneuvering so skipping the opening is fine. So another alternative is to use the <a href="https://en.wikipedia.org/wiki/Fischer_random_chess" target="_blank" class="postlink" rel="nofollow noreferrer noopener">Chess960 varition</a>, which starts the game with the back row in randomized positions. I haven't played this variation myself, however. Instead, I use mulligans to level the playing field.
 
-Since the <a href="http://www.scachsdamor.org/" target="_blank" class="postlink" rel="nofollow noreferrer noopener">earliest recorded game</a>, there's been a strict tradition of not allowing players to take back moves. It's a good rule for competitive chess, of course. I've often discovered a mistake moments after letting go of a piece. That said, letting the other player take back a mistake allows the game to remain interesting. If I feel the other player has made a mistake that costs them a causal game, I'm happy to let them take it back. 
+Since the <a href="http://www.scachsdamor.org/" target="_blank" class="postlink" rel="nofollow noreferrer noopener">earliest recorded game</a>, there's been a strict tradition of not allowing players to take back moves. It's a good rule for competitive chess, of course. I've often discovered a mistake moments after letting go of a piece. That said, letting the other player take back a mistake allows the game to remain interesting. If I feel the other player has made a mistake that costs them a causal game, I'm happy to let them take it back.
 
-Ultimately chess remains interesting because a small number of rules produce a game balanced on a knife edge. Many outstanding minds and untold computing power have been unable to solve this puzzle. But that doesn't mean we have to be so unforgiving. 
+Ultimately chess remains interesting because a small number of rules produce a game balanced on a knife edge. Many outstanding minds and untold computing power have been unable to solve this puzzle. But that doesn't mean we have to be so unforgiving.
