@@ -1,9 +1,11 @@
 ---
-layout: page
+layout: default
 title: Reviews
 comments: yes
 permalink: /reviews/
 ---
+
+<h1 class="page-heading">Reviews</h1>
 
 My reviews come with <a href="/2026/07/15/ratings.html">a 5-star
 rating</a>. I use the full range
@@ -19,22 +21,22 @@ good.
 <div class="home">
 
   <ul class="post-list">
-
     {%- for post in site.posts -%}
     {%- if post.tags contains 'review' -%}
       <li>
+        {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
+        {%- for stars in ratings %}
+          {%- if post.tags contains stars %}
+              <span class="post-meta">{{ stars }}&mdash;</span>
+          {%- endif -%}
+        {%- endfor -%}
+        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
-            {%- include subtitle.html post=post -%}
-
+            {% include subtitle.html post=post %}
           </a>
         </h2>
-                  {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
-          {%- for stars in ratings %}
-            {%- if post.tags contains stars %}
-              <span class="post-meta">({{ stars }}) {{ post.date | date: "%b %-d, %Y" }} </span>
-            {%- endif -%}
-          {%- endfor -%}
+
       </li>
     {% endif %}
     {% endfor %}
