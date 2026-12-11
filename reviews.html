@@ -26,14 +26,15 @@ good.
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
             {%- include subtitle.html post=post -%}
-          {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
-          {%- for stars in ratings %}
-            {%- if post.tags contains stars %}
-              ({{ stars }})
-            {%- endif -%}
-          {%- endfor -%}
+
           </a>
         </h2>
+                  {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
+          {%- for stars in ratings %}
+            {%- if post.tags contains stars %}
+              <span class="post-meta">({{ stars }}) {{ post.date | date: "%b %-d, %Y" }} </span>
+            {%- endif -%}
+          {%- endfor -%}
       </li>
     {% endif %}
     {% endfor %}
