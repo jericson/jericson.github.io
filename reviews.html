@@ -10,6 +10,8 @@ rating</a>. I use the full range
 and <a href="/tag/⭐⭐⭐.html">⭐⭐⭐</a> games are actually pretty
 good.
 
+<hr/>
+
 <!-- Just too slow. :-(
     <a href="/2023/10/02/top10.html"><img src="https://boardgamegeek.com/jswidget.php?username=Ichthydion&numitems=10&header=1&text=title&images=medium&show=top10&imagesonly=1&imagepos=center&inline=1&domains%5B%5D=boardgame&imagewidget=1" border="0"/></a>
 -->
@@ -21,17 +23,16 @@ good.
     {%- for post in site.posts -%}
     {%- if post.tags contains 'review' -%}
       <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
             {%- include subtitle.html post=post -%}
-          </a>
           {%- assign ratings = "⭐,⭐⭐,⭐⭐⭐,⭐⭐⭐⭐,⭐⭐⭐⭐⭐" |  split: "," -%}
           {%- for stars in ratings %}
             {%- if post.tags contains stars %}
               ({{ stars }})
             {%- endif -%}
           {%- endfor -%}
+          </a>
         </h2>
       </li>
     {% endif %}
