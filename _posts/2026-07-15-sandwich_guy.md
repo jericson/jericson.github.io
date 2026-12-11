@@ -1,7 +1,7 @@
 ---
 layout: post
 title: _The Sandwich Guy_ serves the ingredients he's dealt
-tags: game review ⭐⭐⭐
+tags: game review ⭐⭐⭐ Isaludo
 comments: yes
 ---
 

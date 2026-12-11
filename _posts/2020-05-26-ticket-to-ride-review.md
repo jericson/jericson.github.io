@@ -2,7 +2,7 @@
 layout: post
 title: 'Ticket to Ride'
 subtitle: 'A classic that needs expansions'
-tags: game review
+tags: game review ⭐⭐
 ---
 
 [Originally published on Board Game
@@ -20,7 +20,7 @@ A lot of Eurogames have only a light dusting of theme and that's fine if they pr
 
 On the other hand, I do rather like the destination card system and building out routes. The little train cars are pleasing to place on the map. (But why aren't they shaped differently per color like they are on the train cards?) Watching other players claim routes and hoping they don't interfere with your plans can be tense. Deciding whether you need to build before someone else does almost redeems train card collecting mechanic. Once one player starts putting down train cars, that often opens the floodgates. It makes for interesting tension and a division between the opening and middle sections of the game.
 
-The other difficult decision is whether to draw more destinations and which ones to keep. Inexperienced players tend not to grasp how beneficial it can be to draw new destinations before, sometimes well before, completing the destinations in hand. Yes there's a risk of drawing unplayable cards. That risk is countered by substantial reward for getting easy points when the destination is near your existing cities. Near the end of the game, if you have a really long route such as NY to LA, you might even find new destinations are already completed. When players start drawing destinations, that marks the beginning of the endgame. 
+The other difficult decision is whether to draw more destinations and which ones to keep. Inexperienced players tend not to grasp how beneficial it can be to draw new destinations before, sometimes well before, completing the destinations in hand. Yes there's a risk of drawing unplayable cards. That risk is countered by substantial reward for getting easy points when the destination is near your existing cities. Near the end of the game, if you have a really long route such as NY to LA, you might even find new destinations are already completed. When players start drawing destinations, that marks the beginning of the endgame.
 
 Player interaction is almost purely confrontational. Whether on purpose or just as a part of building the most direct route, it's not uncommon to block other player's paths. Compare that to Carcassonne where sometimes your best move extends another player's road or completes their cloister. Ticket to Ride depends on players blocking each other to build suspense. (This is another spot the theme breaks down. Why can't two players claim the same route? Are these trains perpetually overbooked?)
 
