@@ -98,3 +98,13 @@ sets.
 ⭐⭐⭐ <a
 href="https://meta.jlericson.com/t/about-the-reviews-category/180">out
 of 5</a>
+
+This is the first in my series of reviews of <a
+href="https://boardgamegeek.com/boardgamedesigner/121533/wilhelm-su"
+>Wil Su</a>'s <a
+href="https://boardgamegeek.com/thread/2587399/isaludo-ten-new-solo-card-games-playable-with-a-st"
+>Isaludo series</a>:
+
+1. <a href="https://jlericson.com/2026/07/15/sandwich_guy.html"><i>The
+   Sandwich Guy</i></a>
+2. <a href="https://jlericson.com/2026/07/29/skyway.html"><i>Skyway</i></a>
