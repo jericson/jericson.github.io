@@ -2,7 +2,7 @@
 layout: post
 title: 'Wasted Pizza'
 subtitle: 'Not Recommended'
-tags: game review steam
+tags: game review steam ⭐
 ---
 
 [Originally published on Steam](https://steamcommunity.com/id/jlericson/recommended/709820/)
