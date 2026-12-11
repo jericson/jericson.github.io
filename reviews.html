@@ -5,9 +5,10 @@ comments: yes
 permalink: /reviews/
 ---
 
-My reviews come with [a 5-star rating](/2026/07/15/ratings.html). I
-use the full range and [⭐⭐⭐](/tag/⭐⭐⭐.html) games are actually
-pretty good.
+My reviews come with <a href="/2026/07/15/ratings.html">a 5-star
+rating</a>. I use the full range
+and <a href="/tag/⭐⭐⭐.html">⭐⭐⭐</a> games are actually pretty
+good.
 
 <!-- Just too slow. :-(
     <a href="/2023/10/02/top10.html"><img src="https://boardgamegeek.com/jswidget.php?username=Ichthydion&numitems=10&header=1&text=title&images=medium&show=top10&imagesonly=1&imagepos=center&inline=1&domains%5B%5D=boardgame&imagewidget=1" border="0"/></a>
@@ -17,11 +18,10 @@ pretty good.
 
   <ul class="post-list">
 
-    {% for post in site.posts %}
-    {% if post.tags contains 'review' %}
+    {%- for post in site.posts -%}
+    {%- if post.tags contains 'review' -%}
       <li>
         <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-
         <h2>
           <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
             {%- include subtitle.html post=post -%}
